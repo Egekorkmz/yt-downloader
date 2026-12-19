@@ -54,14 +54,3 @@ Run in PowerShell:
 ```
 
 Output: `dist\YT Downloader\YT Downloader.exe`.
-
-## Automated Builds (GitHub Actions)
-
-The workflow in `.github/workflows/build.yml` runs the test suite and builds both `YT-Downloader-macOS.dmg` and `YT-Downloader-Windows.zip` on pushes to `main`, pull requests, and manual workflow dispatches.
-
-To publish both artifacts to a GitHub Release automatically, push a version tag starting with `v`:
-
-```bash
-git tag v0.1.0
-git push origin v0.1.0
-```
