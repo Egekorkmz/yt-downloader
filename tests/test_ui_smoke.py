@@ -98,7 +98,7 @@ def test_history_thumbnail_url_persistence(tmp_path: Path) -> None:
 def test_formatters_helpers() -> None:
     assert format_eta_left(37) == "0:37 left"
     assert format_eta_left(None) == ""
-    assert shorten_path(str(Path.home() / "Downloads")) == "~/Downloads"
+    assert shorten_path(str(Path.home() / "Downloads")) == f"~{os.sep}Downloads"
     assert format_relative_date("2025-12-14T10:00:00+00:00") == "Dec 14"
 
 
